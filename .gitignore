@@ -1,28 +1,123 @@
+# ==========================================
 # Dependencies
+# ==========================================
 node_modules/
+.pnpm-store/
+.yarn/
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
 
-# Expo & Metro
+# ==========================================
+# Expo & Metro Bundler
+# ==========================================
 .expo/
 .expo-export-test/
 dist/
 web-build/
+.metro-health-check*
+*.jsbundle
 
-# Native / Build Artifacts
+# ==========================================
+# Build Outputs & Native Packages
+# ==========================================
 *.apk
 *.aab
 *.ipa
-*.env
-*.env.local
-*.env.*.local
+*.tar.gz
 
-# IDE / System
-.DS_Store
+# ==========================================
+# Android Generated Files & Build Cache
+# ==========================================
+android/app/build/
+android/build/
+android/.gradle/
+android/.idea/
+android/.cxx/
+android/captures/
+android/local.properties
+android/*.iml
+android/app/*.iml
+
+# ==========================================
+# iOS Generated Files & Build Cache
+# ==========================================
+ios/build/
+ios/Pods/
+ios/DerivedData/
+ios/*.xcworkspace
+ios/*.xcodeproj/project.xcworkspace
+ios/*.xcodeproj/xcuserdata/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.dSYM.zip
+*.dSYM
+
+# ==========================================
+# Environment & Secrets (Security Critical)
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.pepk
+
+# ==========================================
+# IDE & Code Editors
+# ==========================================
 .idea/
-.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
 *.swp
 *.swo
+*~
+*.sublime-project
+*.sublime-workspace
 
-# Logs
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==========================================
+# Logs & Testing/Cache Artifacts
+# ==========================================
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+lerna-debug.log*
+pnpm-debug.log*
+.cache/
+coverage/
+.nyc_output/
+.eslintcache
+.tsbuildinfo
